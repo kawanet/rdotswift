@@ -1,7 +1,7 @@
 {
   "name": "rdotswift",
   "description": "iOS Swift code generator from Android app's res/values/strings.xml",
-  "version": "1.2.2",
+  "version": "2.0.0",
   "author": "@kawanet",
   "bin": {
     "rdotswift": "./rdotswift.cli.js"
@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "process.argv": "^1.0.0",
-    "rdotjson": "^2.1.0"
+    "rdotjson": "^3.0.0"
   },
   "devDependencies": {
     "jshint": "^2.13.6"
@@ -24,7 +24,7 @@
     }
   },
   "engines": {
-    "node": ">=20.19.0"
+    "node": ">=22.18.0"
   },
   "files": [
     "*.js",
